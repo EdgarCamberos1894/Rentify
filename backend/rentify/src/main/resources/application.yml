@@ -35,7 +35,7 @@ jwt:
   time:
     expiration: ${JWT_EXPIRATION:86400000} # 1 dia en milisegundos
   secret:
-    key: ${JWT_SECRETKEY:OuqtXAJaOLVlcEmXSn6h5v2zL+FZgHSVl2ZjjXOXAqY=}
+    key: ${JWT_SECRETKEY}
 
 token:
   time:
