@@ -10,7 +10,7 @@ El inicio de sesion permite cargar una cuenta de propietario con datos publicado
 - Contrasena: `Demo123!`
 
 - Frontend desplegado: [Rentify](https://rentify.cambers.lat)
-- Swagger backend: [API Docs](https://rentify-4x9t.onrender.com/swagger-ui/index.html)
+- Swagger backend: [API Docs](https://api.rentify.cambers.lat/swagger-ui/index.html)
 - Repositorio: [EdgarCamberos1894/Rentify](https://github.com/EdgarCamberos1894/Rentify)
 - Repositorio colaborativo original: [No-Country-simulation/S18-23-n-java-react](https://github.com/No-Country-simulation/S18-23-n-java-react)
 
@@ -106,18 +106,20 @@ RESEND_EMAIL=rentyfy@cambers.lat
 RESEND_NAME=Rentify
 
 FRONT_BASE_URL=http://localhost:3000
+# Produccion: FRONT_BASE_URL=https://rentify.cambers.lat
 VERIFYEMAIL_URL=/auth/verify-email
 RESETPASSWORD_URL=/auth/reset-password
 
 JWT_EXPIRATION=86400000
-JWT_SECRETKEY=base64-secret
-CORS_ALLOWED=http://localhost:*
+JWT_SECRETKEY=replace-with-a-base64-encoded-secret
+CORS_ALLOWED=http://localhost:*,https://rentify.cambers.lat
 ```
 
 Frontend:
 
 ```env
 VITE_API_URL=http://localhost:8080/api/v1
+# Produccion: VITE_API_URL=https://api.rentify.cambers.lat/api/v1
 VITE_CLOUDINARY_CLOUD_NAME=cloud_name
 VITE_CLOUDINARY_UPLOAD_PRESET=upload_preset
 VITE_CLOUDINARY_FOLDER=folder
