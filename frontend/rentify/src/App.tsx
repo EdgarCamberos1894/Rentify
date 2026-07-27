@@ -1,15 +1,28 @@
 import { BrowserRouter as Router, Routes, Route, Navigate } from "react-router-dom";
+import { CssBaseline } from "@mui/material";
+import { ThemeProvider } from "@mui/material/styles";
 import { AuthProvider, AlertProvider } from "./context";
-import { ThemeProvider } from "@emotion/react";
 import AlertElement from "./components/Alert/AlertElement";
 import Navbar from "./components/Navbar/Navbar";
-import { LandingPage, LoginPage, ExplorePage, PropertyInfoPage, AuthPage, ProfilePage, RegisterPage, RegisterPropertyPage, ModifyPropertyPage, ResetPasswordPage, VerifyEmailPage } from "./pages";
+import {
+  LandingPage,
+  LoginPage,
+  ExplorePage,
+  PropertyInfoPage,
+  AuthPage,
+  ProfilePage,
+  RegisterPage,
+  RegisterPropertyPage,
+  ModifyPropertyPage,
+  ResetPasswordPage,
+  VerifyEmailPage,
+} from "./pages";
 import theme from "./theme/theme";
-
 
 function App() {
   return (
     <ThemeProvider theme={theme}>
+      <CssBaseline />
       <AuthProvider>
         <AlertProvider>
           <Router>
@@ -37,7 +50,7 @@ function App() {
                   element={<ModifyPropertyPage />}
                 />
               </Route>
-              <Route path="*" element={<Navigate to={"/"}/>}></Route>
+              <Route path="*" element={<Navigate to="/" />} />
             </Routes>
             <AlertElement />
           </Router>
