@@ -9,8 +9,8 @@ El inicio de sesion permite cargar una cuenta de propietario con datos publicado
 - Correo: `johndoe@example.com`
 - Contrasena: `Demo123!`
 
-- Frontend desplegado: [Rentify](https://rentify.cambers.lat)
-- Swagger backend: [API Docs](https://api.rentify.cambers.lat/swagger-ui/index.html)
+- Frontend desplegado: [Rentify](https://rentify.cambers.cv)
+- Swagger backend: [API Docs](https://api.rentify.cambers.cv/swagger-ui/index.html)
 - Repositorio: [EdgarCamberos1894/Rentify](https://github.com/EdgarCamberos1894/Rentify)
 - Repositorio colaborativo original: [No-Country-simulation/S18-23-n-java-react](https://github.com/No-Country-simulation/S18-23-n-java-react)
 
